@@ -11,6 +11,11 @@
   - [Remove a border](Add-Solid-Color-Border#restoring-the-original-crop)
 - [Square Crop](Square-Crop)
 
+**Actions**
+
+- [Frequency Separation – FX-Ray](Frequency-Separation-FX-Ray)
+- [High Pass Smart Sharpen](High-Pass-Smart-Sharpen)
+
 **Project**
 
 - [Source files](https://github.com/lendres/Photoshop-Scripts-and-Actions/tree/main/src)

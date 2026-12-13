@@ -1,5 +1,7 @@
 Run a script directly with **File > Scripts > Browse** each time you need it, or run its installer once to create an action in **Window > Actions**.
 
+Already have an `.atn` file? [Load the action set](#load-an-action-set) directly.
+
 | Method | Advantages | Trade-offs |
 | --- | --- | --- |
 | Run directly | No setup. Works from any accessible folder. Easy to try a script or use it occasionally. | You browse to the script every time. |
@@ -9,7 +11,20 @@ Run a script directly with **File > Scripts > Browse** each time you need it, or
 
 [Download the ZIP](https://github.com/lendres/Photoshop-Scripts-and-Actions/archive/refs/heads/main.zip) and extract it, or clone the [repository](https://github.com/lendres/Photoshop-Scripts-and-Actions). Find the tool under [src](https://github.com/lendres/Photoshop-Scripts-and-Actions/tree/main/src). Keep its folder together, including any settings files and helper files. Use a writable folder if you plan to edit presets.
 
-Each [tool guide](Home) lists the script and installer filenames, companion files and document requirements. Use desktop Photoshop with scripting support.
+See the [tool guides](Home) for filenames and document requirements. Use desktop Photoshop with scripting support.
+
+## Load an action set
+
+For a downloaded `.atn` file, use the Actions panel directly. No script installer is needed.
+
+1. In desktop Photoshop, open **Window > Actions**.
+2. Open the panel menu, choose **Load Actions**, select the `.atn` file and click **Load**. Avoid **Replace Actions**, which removes the current sets from the panel.
+3. Expand the new set. The set name can differ from the filename. Check the [tool guide](Home) for the set name and document requirements.
+4. Open the image, select the action within the set and click **Play**.
+
+The standalone sets in this collection contain their recorded steps. Moving their source files after loading leaves the loaded actions usable. For an updated version, save any customizations and load the revised set. Script installers work differently because their actions reference external files.
+
+See Adobe’s [guide to managing actions and action sets](https://helpx.adobe.com/photoshop/desktop/automate-tasks/automation-settings-and-presets/manage-actions-and-action-sets.html).
 
 ## Run directly
 
@@ -26,7 +41,7 @@ Each [tool guide](Home) lists the script and installer filenames, companion file
 
 The installer creates a temporary action file, loads it into Photoshop and removes the temporary file. Keep the original scripts available. Each person should run the installer from their own copy.
 
-## Update, move or remove
+## Update, move or remove script actions
 
 - **Update in place.** Back up custom settings. Replace the script at the same path and the action uses the new version on its next run.
 - **Move to another folder or drive.** Keep the original filenames and rerun the installer at the new location. Test the new set before deleting the old one. Reinstalling can create duplicate sets.
