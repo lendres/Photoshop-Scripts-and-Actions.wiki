@@ -1,21 +1,51 @@
-## Install Square Crop on Windows
+Run a script directly with **File > Scripts > Browse** each time you need it, or run its installer once to create an action in **Window > Actions**.
 
-1. [Download the ZIP](https://github.com/lendres/Photoshop-Scripts-and-Actions/archive/refs/heads/main.zip) and extract it, or clone the [repository](https://github.com/lendres/Photoshop-Scripts-and-Actions).
-2. Put the **Square Crop** folder in its permanent location. Keep **Install.jsx** and **SquareWhite.jsx** together. If using a network drive, make sure Photoshop can access it.
-3. In desktop Photoshop, choose **File > Scripts > Browse**. Select **Install.jsx** and click **Open**. No photo needs to be open.
-4. After the confirmation, choose **Window > Actions**. Expand **Square Crop** to find **Square with white margins**.
-5. Open a rectangular photo, select the action and press **Play**. Check the [examples and layer behavior](Square-Crop).
+| Method | Advantages | Trade-offs |
+| --- | --- | --- |
+| Run directly | No setup. Works from any accessible folder. Easy to try a script or use it occasionally. | You browse to the script every time. |
+| Install an action | Play from the Actions panel or assign a function key. Convenient for repeated use. | The supplied installers require Windows. Actions store the full script path. After moving the folder, run the installer again. |
 
-The installer loads a temporary action file and removes that file afterward. The action stores the full path to **SquareWhite.jsx**. Keep the script in place.
+## Get the files
 
-## Move or update the scripts
+[Download the ZIP](https://github.com/lendres/Photoshop-Scripts-and-Actions/archive/refs/heads/main.zip) and extract it, or clone the [repository](https://github.com/lendres/Photoshop-Scripts-and-Actions). Find the tool under [src](https://github.com/lendres/Photoshop-Scripts-and-Actions/tree/main/src). Keep its folder together, including any settings files and helper files. Use a writable folder if you plan to edit presets.
 
-If the script path stays the same, replacing **SquareWhite.jsx** updates the action on its next run.
+Each [tool guide](Home) lists the script and installer filenames, companion files and document requirements. Use desktop Photoshop with scripting support.
 
-If the folder moves or the drive letter changes, run **Install.jsx** again from the new location. The installer leaves existing action sets alone. Test the newly added set before removing any obsolete copy from the Actions panel. Save custom actions before deleting a set.
+## Run directly
+
+1. Open a document if the tool needs one.
+2. Choose **File > Scripts > Browse** and select the working `.jsx` file. Skip files whose names start with `Install`.
+3. Click **Open** and follow any prompts. Repeat these steps each time. On macOS, use this method for compatible scripts.
+
+## Install actions on Windows
+
+1. Put the folder where you plan to keep it. No document is needed for installation.
+2. Choose **File > Scripts > Browse** and open the installer. Where both options exist, use `Install.jsx` for the whole set or an individual `Install … .jsx` file for just one tool.
+3. After confirmation, open **Window > Actions**. Expand the new set, select the action and click **Play** when ready to use it. The script still displays its usual prompts.
+4. Optionally, select the action and use the Actions panel menu to open **Action Options** and assign an available function key.
+
+The installer creates a temporary action file, loads it into Photoshop and removes the temporary file. Keep the original scripts available. Each person should run the installer from their own copy.
+
+## Update, move or remove
+
+- **Update in place.** Back up custom settings. Replace the script at the same path and the action uses the new version on its next run.
+- **Move to another folder or drive.** Keep the original filenames and rerun the installer at the new location. Test the new set before deleting the old one. Reinstalling can create duplicate sets.
+- **Remove an action.** Save any custom actions first. Select only the unwanted action or set in the Actions panel and use the trash icon. This leaves the files on disk. Direct use needs no uninstall.
 
 ## Troubleshooting
 
-- **Script cannot be found** — Check that the drive is connected and the file has its original name. If its path changed, reinstall from the new folder.
-- **No change after playback** — Check the canvas dimensions. Square images already meet the target.
-- **Run once without installing** — With a photo open, choose **File > Scripts > Browse** and open **SquareWhite.jsx** directly.
+| Symptom | What to check |
+| --- | --- |
+| Photoshop cannot find the script | Reconnect the drive, restore the expected filename or reinstall from the new folder. |
+| Installer reports a missing file or include | Extract the complete tool folder. Check for a missing `.jsxinc` helper or an extra `.txt` extension. |
+| No new item appears under File > Scripts | Look in **Window > Actions**. Running a script directly creates no menu item. |
+| Script stops on an image | Check the tool guide for supported image modes and required layers or channels. |
+
+## Optional menu setup
+
+For a permanent **File > Scripts** entry, close Photoshop and copy the working scripts and their companion files to the version-specific folder below. Leave out installers. Restart Photoshop after adding, renaming or removing menu scripts.
+
+- Windows — `C:\Program Files\Adobe\Adobe Photoshop <version>\Presets\Scripts`
+- macOS — `/Applications/Adobe Photoshop <version>/Presets/Scripts`
+
+This may require administrator access and can prevent saving settings. Use **Edit > Keyboard Shortcuts > Application Menus** to assign a shortcut to a menu script. To use it in a recorded action, choose **Insert Menu Item** from the Actions panel menu while recording and select the script from **File > Scripts**.

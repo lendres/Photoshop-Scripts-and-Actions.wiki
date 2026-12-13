@@ -1,6 +1,6 @@
 Square Crop keeps the entire current frame. It expands the shorter side of the canvas to match the longer side, centers the photograph, and fills the two new margins with white. The image stays at its original pixel size.
 
-[Install Square Crop](Installation), then open a photo and play **Square Crop > Square with white margins** in **Window > Actions**.
+Open a photo and [choose a run method](Installation). In `src/Square Crop`, run **SquareWhite.jsx** directly or use **Install.jsx** to create **Square Crop > Square with white margins** in the Actions panel.
 
 ## Landscape
 
